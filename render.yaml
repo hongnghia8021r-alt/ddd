@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: midnight-table-48m7
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /manifest.webmanifest
+    autoDeployTrigger: off
